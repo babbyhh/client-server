@@ -1,0 +1,14 @@
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\bin\Debug\net10.0\ServerApp.exe
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\bin\Debug\net10.0\ServerApp.deps.json
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\bin\Debug\net10.0\ServerApp.runtimeconfig.json
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\bin\Debug\net10.0\ServerApp.dll
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\bin\Debug\net10.0\ServerApp.pdb
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.AssemblyInfoInputs.cache
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.AssemblyInfo.cs
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.csproj.CoreCompileInputs.cache
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.dll
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\refint\ServerApp.dll
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.pdb
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ServerApp.genruntimeconfig.cache
+C:\Users\barba\source\repos\SocketProjectSolution\ServerApp\obj\Debug\net10.0\ref\ServerApp.dll
